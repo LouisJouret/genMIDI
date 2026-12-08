@@ -8,3 +8,4 @@ __pycache__
 soundfonts
 samples
 *.mp4
+!media/*.mp4
