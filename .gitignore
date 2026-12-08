@@ -1,6 +1,10 @@
-saved_model
-midi_files
-data
+saved_model*
+midi_files*
+data*
 .venv
 output.mid
 .DS_Store
+__pycache__
+soundfonts
+samples
+*.mp4
