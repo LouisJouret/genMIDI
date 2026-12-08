@@ -1,5 +1,7 @@
-# MusicGenAI 🎵
+# genMIDI 🎵
 A personal project for generating music with AI: a 52M-parameter transformer that writes multi-instrument songs (drums, bass, guitars, keys, a melody ...) one event at a time, trained on the [Lakh MIDI](https://colinraffel.com/projects/lmd/) dataset.
+
+> **A proof of concept.** The pieces have a band, a beat and some structure, but the model is too small to write music that is good to listen to yet. The pipeline (data, tokens, training, sampling, rendering) is what this repo is for; a bigger model is the next step.
 
 - `download.py` downloads Lakh MIDI: the "clean" subset (17,256 files) and the full collection (178,561 files).
 - `preparation.py` turns MIDI files into tokens with [miditok](https://github.com/Natooz/MidiTok) (the clean subset, into `data_ts/`).
@@ -16,11 +18,11 @@ uv venv -p 3.12 .venv && source .venv/bin/activate   # or python3.12 -m venv .ve
 uv pip install -r requirements.txt
 
 mkdir -p saved_model_mem_clean
-gh release download v1.0 -R LouisJouret/musicGenAI -D saved_model_mem_clean   # best.pt (199 MB) + tokenizer.json
+gh release download v1.0 -R LouisJouret/genMIDI -D saved_model_mem_clean   # best.pt (199 MB) + tokenizer.json
 python generate_music.py --max-tokens 4096 --out piece.mid                     # ~45 bars
 python render_video.py piece.mid                                               # -> piece.mp4
 ```
-Without `gh`, download `best.pt` and `tokenizer.json` from the [v1.0 release](https://github.com/LouisJouret/musicGenAI/releases/tag/v1.0) into `saved_model_mem_clean/`.
+Without `gh`, download `best.pt` and `tokenizer.json` from the [v1.0 release](https://github.com/LouisJouret/genMIDI/releases/tag/v1.0) into `saved_model_mem_clean/`.
 
 ## The tokens
 Every song becomes one sequence of [REMI](https://arxiv.org/abs/2002.00212) events:
