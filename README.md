@@ -3,6 +3,10 @@ A personal project for generating music with AI: a 52M-parameter transformer tha
 
 > **A proof of concept.** The pieces have a band, a beat and some structure, but the model is too small to write music that is good to listen to yet. The pipeline (data, tokens, training, sampling, rendering) is what this repo is for; a bigger model is the next step.
 
+[![A one-minute piece written by the model (click to play)](media/clean_band_2_preview.png)](media/clean_band_2_60s.mp4)
+
+*A piece written from scratch by the released model, rendered with `render_video.py` (click to play, with sound).*
+
 - `download.py` downloads Lakh MIDI: the "clean" subset (17,256 files) and the full collection (178,561 files).
 - `preparation.py` turns MIDI files into tokens with [miditok](https://github.com/Natooz/MidiTok) (the clean subset, into `data_ts/`).
 - `prepare_full.py` does the same for the full collection, with the same vocabulary (into `data_full/`).
