@@ -1,9 +1,9 @@
 # genMIDI 🎵
 A personal project for generating music with AI: a 52M-parameter transformer that writes multi-instrument songs (drums, bass, guitars, keys, a melody ...) one event at a time, trained on the [Lakh MIDI](https://colinraffel.com/projects/lmd/) dataset.
 
-> **A proof of concept.** The pieces have a band, a beat and some structure, but the model is too small to write music that is good to listen to yet. The pipeline (data, tokens, training, sampling, rendering) is what this repo is for; a bigger model is the next step.
+> **A proof of concept.** The pieces have a band, a beat and some structure, but the model is too small to write music that is good to listen to yet. The pipeline (data, tokens, training, sampling, rendering) is what this repo is for.
 
-[![A one-minute piece written by the model (click to play)](media/clean_band_2_preview.png)](media/clean_band_2_60s.mp4)
+https://github.com/user-attachments/assets/e557a4f1-8732-4c4a-a596-0da45dd1bb9b
 
 *A piece written from scratch by the released model, rendered with `render_video.py` (click to play, with sound).*
 
